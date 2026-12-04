@@ -1012,7 +1012,7 @@
 			id: "586C935010D2FE74"
 			optional: true
 			rewards: [{
-				command: "/ftbchunks waypoint add \"Twilight Ancient\" -23 2 28 minecraft:overworld light_purple true"
+				command: "/function ftb:echo_waypoint {name:twilight_ancient,x:-23,y:2,z:28}"
 				feedback_message: "feedback_message.ftb.waypoint_claimed"
 				icon: {
 					id: "minecraft:compass"
@@ -1041,7 +1041,7 @@
 			id: "37499343396BC372"
 			optional: true
 			rewards: [{
-				command: "/ftbchunks waypoint add \"The Wyrmwright\" -3 2 51 minecraft:overworld light_purple true"
+				command: "/function ftb:echo_waypoint {name:wyrmwright,x:-3,y:2,z:51}"
 				feedback_message: "feedback_message.ftb.waypoint_claimed"
 				icon: {
 					id: "minecraft:compass"
@@ -1070,7 +1070,7 @@
 			id: "4B92EBBA1F2BBFEA"
 			optional: true
 			rewards: [{
-				command: "/ftbchunks waypoint add \"Twilight Ancient\" -23 2 28 minecraft:overworld light_purple true"
+				command: "/function ftb:echo_waypoint {name:twilight_ancient,x:-23,y:2,z:28}"
 				feedback_message: "feedback_message.ftb.waypoint_claimed"
 				icon: {
 					id: "minecraft:compass"

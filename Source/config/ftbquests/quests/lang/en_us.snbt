@@ -3790,6 +3790,8 @@
 		"&aCrafting Stations&r can pick up items stored in adjacent inventories and will also hold items in their crafting grids."
 		""
 		"They function like their &eTinker's Construct&r version, for those who remember that."
+		""
+		"Make one by &6sneaking&r and using any &6Pickaxe&r on a &6Crafting Table&r. Sneak and use a &6Dye&r on it to recolour it."
 	]
 	quest.4B6154D6F9B7C7BF.title: "&fCrafting Stations"
 	quest.4B7A9469150AF3A1.quest_desc: ["&6The Psimetal Tools&r are a set of tools, comparable to &bDiamond-tier in quality&r, each of which can cast a &bSpell&r each time it performs its intended action."]

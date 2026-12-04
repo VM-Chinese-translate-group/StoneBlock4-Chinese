@@ -2131,6 +2131,7 @@
 			tasks: [{
 				id: "15A05C592A65EDB3"
 				item: { components: { "custommachinery:machine": "ftb:advanced_empowerer" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "fuzzy"
 				type: "item"
 			}]
 			x: 9.5d

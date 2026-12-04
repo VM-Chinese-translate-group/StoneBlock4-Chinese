@@ -5,7 +5,7 @@
 	rewards: [
 		{
 			auto: "no_toast"
-			command: "/endershard @s 8 131 -3593 Void Chasm North"
+			command: "/endershard @s 8 131 -3593 item.ftb.ender_shard_void_chasm_north"
 			id: "27EBCAD2651AD138"
 			permission_level: 3
 			silent: true
@@ -13,7 +13,7 @@
 		}
 		{
 			auto: "no_toast"
-			command: "/endershard @s 8 131 3607 Void Chasm South"
+			command: "/endershard @s 8 131 3607 item.ftb.ender_shard_void_chasm_south"
 			id: "00EC1162EB842D86"
 			permission_level: 3
 			silent: true
@@ -21,7 +21,7 @@
 		}
 		{
 			auto: "no_toast"
-			command: "/endershard @s 3608 131 7 Void Chasm East"
+			command: "/endershard @s 3608 131 7 item.ftb.ender_shard_void_chasm_east"
 			id: "0D23EB824CB0A0C2"
 			permission_level: 3
 			silent: true
@@ -29,7 +29,7 @@
 		}
 		{
 			auto: "no_toast"
-			command: "/endershard @s -3592 131 7 Void Chasm West"
+			command: "/endershard @s -3592 131 7 item.ftb.ender_shard_void_chasm_west"
 			id: "59AD0E3C98FC5EA2"
 			permission_level: 3
 			silent: true
