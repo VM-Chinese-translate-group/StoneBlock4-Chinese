@@ -4,7 +4,7 @@
   "description": "石头世界4简体中文汉化，记得额外下载i18n模组",
   "modpack": {
     "name": "石头世界4",
-    "versionRange": "[1.24.2,)"
+    "versionRange": "[1.25.0,)"
   },
   "authors": [
     "VM汉化组"

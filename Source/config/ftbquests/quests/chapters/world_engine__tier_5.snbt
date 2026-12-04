@@ -905,6 +905,7 @@
 				{
 					id: "5F2164052B261E2F"
 					item: { components: { "custommachinery:machine": "ftb:neutron_activator" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{
