@@ -989,6 +989,7 @@
 						count: 1
 						id: "custommachinery:custom_machine_item"
 					}
+					match_components: "fuzzy"
 					type: "item"
 				}
 				{

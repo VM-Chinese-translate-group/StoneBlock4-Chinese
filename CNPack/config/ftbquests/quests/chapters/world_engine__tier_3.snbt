@@ -1289,7 +1289,7 @@
 			id: "64123F6FE4DEB4EF"
 			optional: true
 			rewards: [{
-				command: "/ftbchunks waypoint add \"The Light Bender\" -5 2 -68 minecraft:overworld light_purple true"
+				command: "/function ftb:echo_waypoint {name:light_bender,x:-5,y:2,z:-68}"
 				feedback_message: "feedback_message.ftb.waypoint_claimed"
 				icon: {
 					id: "minecraft:compass"
@@ -1318,7 +1318,7 @@
 			id: "1680080BED98F027"
 			optional: true
 			rewards: [{
-				command: "/ftbchunks waypoint add \"The Catalyst\" -7 2 -28 minecraft:overworld light_purple true"
+				command: "/function ftb:echo_waypoint {name:catalyst,x:-7,y:2,z:-28}"
 				feedback_message: "feedback_message.ftb.waypoint_claimed"
 				icon: {
 					id: "minecraft:compass"
@@ -1347,7 +1347,7 @@
 			id: "7DE26DE10C64D2E7"
 			optional: true
 			rewards: [{
-				command: "/ftbchunks waypoint add \"The Infernal\" 17 2 -22 minecraft:overworld light_purple true"
+				command: "/function ftb:echo_waypoint {name:infernal,x:17,y:2,z:-22}"
 				feedback_message: "feedback_message.ftb.waypoint_claimed"
 				icon: {
 					id: "minecraft:compass"

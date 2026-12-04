@@ -58,7 +58,7 @@
 			click_action: "open_uri:https://moddedmc.wiki/en/project/oritech/docs/processing/reactor/introduction"
 			height: 1.0d
 			id: "1921E6064403BF31"
-			image: "jei:textures/jei/atlas/gui/icons/info.png"
+			image: "jei:textures/gui/sprites/icons/info.png"
 			rotation: 0.0d
 			width: 1.0d
 			x: 5.5d

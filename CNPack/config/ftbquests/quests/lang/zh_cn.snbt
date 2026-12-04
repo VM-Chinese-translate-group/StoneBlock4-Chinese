@@ -3684,6 +3684,8 @@
 		"你可以从&a合成站&r中取出与其相邻容器中的物品，而且它的合成格中也可以存储物品。"
 		""
 		"它就跟&e匠魂&r里那个一样，如果你玩过的话。"
+		""
+		"Make one by &6sneaking&r and using any &6Pickaxe&r on a &6Crafting Table&r. Sneak and use a &6Dye&r on it to recolour it."
 	]
 	quest.4B6154D6F9B7C7BF.title: "&f合成站"
 	quest.4B7A9469150AF3A1.quest_desc: ["&6Psi金属工具&r的质量相当于&b钻石级&r，每次执行其预期动作时，都可以施展一个&b术式&r。"]
@@ -4391,7 +4393,7 @@
 		""
 		"用令牌可以直接把他们放回到世界中，但你需要用&a回响编码器&r才能再把他们收起来。"
 		""
-		"&c警告&r：用令牌将村民放回世界中会导致村民失去他的工作和等级！"
+		"&cWarning&r: Placing the Villager back into the world as a Token will reset the Villager's level!"
 		"{@pagebreak}"
 		"虽然这帮村民不用吃饭也能干活，但还是建议你给他们喂点食物。"
 		""
