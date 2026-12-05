@@ -4393,7 +4393,7 @@
 		""
 		"用令牌可以直接把他们放回到世界中，但你需要用&a回响编码器&r才能再把他们收起来。"
 		""
-		"&cWarning&r: Placing the Villager back into the world as a Token will reset the Villager's level!"
+		"&c警告&r：用令牌将村民放回世界中会重置村民的等级！"
 		"{@pagebreak}"
 		"虽然这帮村民不用吃饭也能干活，但还是建议你给他们喂点食物。"
 		""
