@@ -3685,7 +3685,7 @@
 		""
 		"它就跟&e匠魂&r里那个一样，如果你玩过的话。"
 		""
-		"Make one by &6sneaking&r and using any &6Pickaxe&r on a &6Crafting Table&r. Sneak and use a &6Dye&r on it to recolour it."
+		"&6潜行&r状态下对&6工作台&r使用任意&6镐子&r即可制作。潜行并对它使用&6染料&r即可重新着色。"
 	]
 	quest.4B6154D6F9B7C7BF.title: "&f合成站"
 	quest.4B7A9469150AF3A1.quest_desc: ["&6Psi金属工具&r的质量相当于&b钻石级&r，每次执行其预期动作时，都可以施展一个&b术式&r。"]
