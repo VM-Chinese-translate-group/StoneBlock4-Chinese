@@ -650,6 +650,7 @@
   "ftb.item.rock_cookie.tooltip": "Rock Cookie",
   "ftb.item.stone_pebble": "Stone Pebble",
   "ftb.jei.info.sfm.xp_shard": "Drop an anvil onto a Draconium Block while holding an Enchanted Book to create this. Obsidian does not work in this pack.",
+  "ftb.jei.info.justdirethings.portal_fluid_source": "Made in the End Ring.",
   "ftb.jei.feeditem.desc": "Use this item on a Cow to create a corresponding Fluid Cow.",
   "ftb.jei.feeditem.makes": "Can create the following Fluid Cows:",
   "ftb.jei.feeditem.makes_line": "%s",
