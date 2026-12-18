@@ -650,6 +650,7 @@
   "ftb.item.rock_cookie.tooltip": "石头曲奇",
   "ftb.item.stone_pebble": "石子",
   "ftb.jei.info.sfm.xp_shard": "手持一本附魔书，将铁砧砸落到一个龙块上即可制作此物。黑曜石在该整合包中无法生效。",
+  "ftb.jei.info.justdirethings.portal_fluid_source": "Made in the End Ring.",
   "ftb.jei.feeditem.desc": "对牛使用此物品以创造流体牛。",
   "ftb.jei.feeditem.makes": "可以创造以下流体牛：",
   "ftb.jei.feeditem.makes_line": "%s",
