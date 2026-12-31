@@ -3,8 +3,6 @@ navigation:
   title: 世界引擎
   position: 1
   icon: "ftb:world_engine_machine_block"
-  item_ids:
-  - ftb:world_engine_machine_block
 ---
 
 <Column alignItems="center" fullWidth={true}>
