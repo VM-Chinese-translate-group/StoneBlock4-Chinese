@@ -28,7 +28,7 @@
 						"psi:spell": {
 							modsRequired: [{
 								modName: "psi"
-								modVersion: "1.21.1-110"
+								modVersion: "1.21.1-111"
 							}]
 							spellList: {
 								spellList: [
@@ -173,11 +173,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_subtract"
+											key: "psi:operator_subtract"
 											params: {
-												_vector1: 1
-												_vector2: 4
-												_vector3: 0
+												_number1: 1
+												_number2: 4
+												_number3: 0
 											}
 										}
 										x: 4
@@ -205,11 +205,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_sum"
+											key: "psi:operator_sum"
 											params: {
-												_vector1: 1
-												_vector2: 3
-												_vector3: 0
+												_number1: 1
+												_number2: 3
+												_number3: 0
 											}
 										}
 										x: 5
@@ -319,7 +319,7 @@
 						"psi:spell": {
 							modsRequired: [{
 								modName: "psi"
-								modVersion: "1.21.1-110"
+								modVersion: "1.21.1-111"
 							}]
 							spellList: {
 								spellList: [
@@ -384,11 +384,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_sum"
+											key: "psi:operator_sum"
 											params: {
-												_vector1: 4
-												_vector2: 1
-												_vector3: 0
+												_number1: 4
+												_number2: 1
+												_number3: 0
 											}
 										}
 										x: 3
@@ -396,11 +396,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_sum"
+											key: "psi:operator_sum"
 											params: {
-												_vector1: 1
-												_vector2: 2
-												_vector3: 0
+												_number1: 1
+												_number2: 2
+												_number3: 0
 											}
 										}
 										x: 3
@@ -569,7 +569,7 @@
 						"psi:spell": {
 							modsRequired: [{
 								modName: "psi"
-								modVersion: "1.21.1-110"
+								modVersion: "1.21.1-111"
 							}]
 							spellList: {
 								spellList: [
@@ -641,11 +641,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_subtract"
+											key: "psi:operator_subtract"
 											params: {
-												_vector1: 1
-												_vector2: 2
-												_vector3: 0
+												_number1: 1
+												_number2: 2
+												_number3: 0
 											}
 										}
 										x: 2
@@ -758,7 +758,7 @@
 						"psi:spell": {
 							modsRequired: [{
 								modName: "psi"
-								modVersion: "1.21.1-110"
+								modVersion: "1.21.1-111"
 							}]
 							spellList: {
 								spellList: [
@@ -835,11 +835,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_sum"
+											key: "psi:operator_sum"
 											params: {
-												_vector1: 2
-												_vector2: 1
-												_vector3: 0
+												_number1: 2
+												_number2: 1
+												_number3: 0
 											}
 										}
 										x: 4
@@ -899,7 +899,7 @@
 						"psi:spell": {
 							modsRequired: [{
 								modName: "psi"
-								modVersion: "1.21.1-110"
+								modVersion: "1.21.1-111"
 							}]
 							spellList: {
 								spellList: [
@@ -952,10 +952,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_multiply"
+											key: "psi:operator_multiply"
 											params: {
+												_number1: 3
 												_number2: 2
-												_vector1: 3
+												_number3: 0
 											}
 										}
 										x: 1
@@ -983,11 +984,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_subtract"
+											key: "psi:operator_subtract"
 											params: {
-												_vector1: 3
-												_vector2: 1
-												_vector3: 0
+												_number1: 3
+												_number2: 1
+												_number3: 0
 											}
 										}
 										x: 2
@@ -1063,7 +1064,7 @@
 						"psi:spell": {
 							modsRequired: [{
 								modName: "psi"
-								modVersion: "1.21.1-110"
+								modVersion: "1.21.1-111"
 							}]
 							spellList: {
 								spellList: [
@@ -1120,11 +1121,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_sum"
+											key: "psi:operator_sum"
 											params: {
-												_vector1: 1
-												_vector2: 3
-												_vector3: 0
+												_number1: 1
+												_number2: 3
+												_number3: 0
 											}
 										}
 										x: 1
@@ -1193,11 +1194,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_sum"
+											key: "psi:operator_sum"
 											params: {
-												_vector1: 3
-												_vector2: 2
-												_vector3: 0
+												_number1: 3
+												_number2: 2
+												_number3: 0
 											}
 										}
 										x: 2
@@ -1205,10 +1206,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_multiply"
+											key: "psi:operator_multiply"
 											params: {
+												_number1: 4
 												_number2: 3
-												_vector1: 4
+												_number3: 0
 											}
 										}
 										x: 2
@@ -1224,11 +1226,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_sum"
+											key: "psi:operator_sum"
 											params: {
-												_vector1: 4
-												_vector2: 2
-												_vector3: 0
+												_number1: 4
+												_number2: 2
+												_number3: 0
 											}
 										}
 										x: 3
@@ -1236,10 +1238,11 @@
 									}
 									{
 										data: {
-											key: "psi:operator_vector_multiply"
+											key: "psi:operator_multiply"
 											params: {
+												_number1: 2
 												_number2: 4
-												_vector1: 2
+												_number3: 0
 											}
 										}
 										x: 3
