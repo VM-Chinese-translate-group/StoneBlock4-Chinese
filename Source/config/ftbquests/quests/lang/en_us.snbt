@@ -3207,7 +3207,7 @@
 	]
 	quest.4032C8BD158D1776.title: "Warp Scrolls"
 	quest.4080C053E58A8B55.quest_desc: [
-		"&6Baubley Heart Canisters'&r weapons add +1 base damage for each &bHeart Canister&r inserted into them, for up to +96 base damage."
+		"&6Baubley Heart Canisters'&r weapons gain base damage for each &bHeart Canister&r inserted into them: +1 for the &aVitality Blade&r (up to +80) and +0.5 for the &aVigor Bow&r (up to +40)."
 		""
 		"&eNote&r: To craft these, you will need the &dSpirit&r and &aMachine Block&r &6World Engine Upgrades&r. "
 		""
